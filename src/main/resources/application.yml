@@ -1,0 +1,21 @@
+
+spring:
+  application:
+    name: bankapplication
+
+  security:
+    user:
+      name: none
+      password: none
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/bharathbank
+    username: root
+    password: MyNewPassword123!
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    generate-ddl: true
+    show-sql: true
